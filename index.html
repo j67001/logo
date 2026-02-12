@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Redirecting...</title>
+    <script>
+        // 你的圖片清單
+        const gifs = [
+            "https://hinhnenonline.com/wp-content/uploads/2025/01/doraemon-gif-1.gif",
+            "https://hinhnenonline.com/wp-content/uploads/2025/01/doraemon-gif-2.gif",
+            "https://hinhnenonline.com/wp-content/uploads/2025/01/doraemon-gif-3.gif",
+            "https://hinhnenonline.com/wp-content/uploads/2025/01/doraemon-gif-4.gif",
+            "https://hinhnenonline.com/wp-content/uploads/2025/01/doraemon-gif-5.gif",
+            "https://hinhnenonline.com/wp-content/uploads/2025/01/doraemon-gif-6.gif",
+            "https://hinhnenonline.com/wp-content/uploads/2025/01/doraemon-gif-7.gif"
+        ];
+
+        // 亂數選擇一個索引
+        const randomGif = gifs[Math.floor(Math.random() * gifs.length)];
+
+        // 執行跳轉
+        window.location.replace(randomGif);
+    </script>
+</head>
+<body>
+    <p>正在載入哆啦A夢...</p>
+</body>
+</html>
